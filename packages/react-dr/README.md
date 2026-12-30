@@ -175,3 +175,5 @@ node packages/react-dr/dist/cli.js /path/to/your/react-project
 ### License
 
 react-dr-cli is MIT-licensed open-source software.
+
+This fork is maintained by [Garrett Siegel](https://garrettsiegel.com/).
